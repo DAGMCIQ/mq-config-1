@@ -1,6 +1,6 @@
 <!--mq
 {
- "enabled": false,
+ "enabled": true,
  "expire": "2027-12-31",
  "min_version": "1.0",
  "offline_days": 7,
