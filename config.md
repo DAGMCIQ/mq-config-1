@@ -14,7 +14,8 @@
    "pos": "banner"
   }
  ],
- "sig": "24b6bb5576de5c080214101e25f949ec7aa73e1ab52b479e5aeea029e801598e"
+ "ver": 1796285879,
+ "sig": "fc57992b9afb71b585f0dc3bdbd218be864b51159efe16ba0c7740d98608bb11"
 }
 -->
 666666
