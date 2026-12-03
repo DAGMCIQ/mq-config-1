@@ -1,6 +1,6 @@
 <!--mq
 {
- "enabled": true,
+ "enabled": false,
  "expire": "2027-12-31",
  "min_version": "1.0",
  "offline_days": 7,
@@ -14,7 +14,7 @@
    "pos": "banner"
   }
  ],
- "sig": "80328a637f06f2c5b43c405e7ad85c0f2bab0c9ed0db7c47c19c595ef8232449"
+ "sig": "24b6bb5576de5c080214101e25f949ec7aa73e1ab52b479e5aeea029e801598e"
 }
 -->
 666666
